@@ -1,0 +1,11 @@
+{
+  "cycleName": "RHNA 6th Cycle",
+  "cycleStart": "2021-10-15",
+  "cycleEnd": "2029-10-15",
+  "targets": {
+    "veryLow": 115664,
+    "low": 66374,
+    "moderate": 72679,
+    "aboveModerate": 201552
+  }
+}
