@@ -19,6 +19,37 @@ export default function MethodologyPage() {
       <main className="container mx-auto px-4 py-8 max-w-4xl space-y-8">
         <Card>
           <CardHeader>
+            <CardTitle>RHNA Cycle & What Counts</CardTitle>
+          </CardHeader>
+          <CardContent className="prose prose-neutral dark:prose-invert">
+            <p className="text-muted-foreground">
+              The Regional Housing Needs Assessment (RHNA) 6th cycle runs from
+              October 15, 2021 to October 15, 2029. To count toward RHNA goals,
+              housing units must receive a certificate of occupancy during this
+              period.
+            </p>
+            <ul className="mt-4 space-y-2 text-muted-foreground">
+              <li>
+                <strong>Completed units</strong> - Only units with completion dates
+                within the cycle period (Oct 2021 - Oct 2029) count toward RHNA
+                progress
+              </li>
+              <li>
+                <strong>Pipeline projects</strong> - Filed, approved, and under
+                construction projects are shown regardless of when they were
+                initiated, as they represent potential future completions
+              </li>
+              <li>
+                <strong>Historical data</strong> - Our records include projects
+                filed as far back as 2010, providing context for long-running
+                developments
+              </li>
+            </ul>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader>
             <CardTitle>Data Sources</CardTitle>
           </CardHeader>
           <CardContent className="prose prose-neutral dark:prose-invert">

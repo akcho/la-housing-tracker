@@ -53,9 +53,9 @@ export function ProgressChart({ data }: ProgressChartProps) {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Production by Status</CardTitle>
+        <CardTitle>Pipeline by Status</CardTitle>
         <CardDescription>
-          Housing units in pipeline by income category
+          Current housing projects by income category
         </CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">

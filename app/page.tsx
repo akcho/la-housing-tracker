@@ -46,7 +46,9 @@ export default function Home() {
           <p className="text-muted-foreground max-w-3xl">
             This tracker monitors housing development in Los Angeles against the
             Regional Housing Needs Assessment (RHNA) targets for the 6th cycle
-            (2021-2029). Data is updated weekly from city planning records.
+            (Oct 2021 - Oct 2029). Only units completed during this period count
+            toward RHNA goals. Pipeline data includes all active projects regardless
+            of filing date.
           </p>
           <Link
             href="/methodology"

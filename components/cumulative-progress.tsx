@@ -36,9 +36,9 @@ export function CumulativeProgress({ data }: CumulativeProgressProps) {
   return (
     <Card>
       <CardHeader>
-        <CardTitle>Cumulative Production</CardTitle>
+        <CardTitle>RHNA Cycle Progress</CardTitle>
         <CardDescription>
-          Housing units by income category and status
+          Units completed since Oct 2021 count toward RHNA goals
         </CardDescription>
       </CardHeader>
       <CardContent className="overflow-x-auto">
