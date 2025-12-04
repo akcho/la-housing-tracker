@@ -160,10 +160,10 @@ export function formatNumber(num: number): string {
 
 export function getChangeTypeLabel(changeType: WeeklyDelta["changeType"]): string {
   const labels: Record<WeeklyDelta["changeType"], string> = {
-    new_filing: "New Filing",
+    new_filing: "Filed",
     approved: "Approved",
-    construction_started: "Construction Started",
-    completed: "Completed",
+    construction_started: "Building",
+    completed: "Done",
     withdrawn: "Withdrawn",
   };
   return labels[changeType];

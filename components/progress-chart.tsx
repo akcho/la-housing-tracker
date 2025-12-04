@@ -32,11 +32,11 @@ const chartConfig = {
     color: "var(--chart-2)", // shadcn teal
   },
   underConstruction: {
-    label: "Under Construction",
+    label: "Building",
     color: "var(--chart-4)", // shadcn yellow
   },
   completed: {
-    label: "Completed",
+    label: "Done",
     color: "var(--chart-1)", // shadcn orange-red
   },
 } satisfies ChartConfig;
@@ -58,8 +58,8 @@ export function ProgressChart({ data }: ProgressChartProps) {
           Housing units in pipeline by income category
         </CardDescription>
       </CardHeader>
-      <CardContent>
-        <ChartContainer config={chartConfig} className="h-[350px] w-full">
+      <CardContent className="overflow-x-auto">
+        <ChartContainer config={chartConfig} className="h-[350px] min-w-[400px]">
           <BarChart data={chartData} accessibilityLayer>
             <CartesianGrid vertical={false} />
             <XAxis

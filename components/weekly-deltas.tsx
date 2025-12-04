@@ -46,13 +46,13 @@ export function WeeklyDeltas({ deltas }: WeeklyDeltasProps) {
           Changes from the past week ({deltas.length} projects, {formatNumber(totalUnits)} units)
         </CardDescription>
       </CardHeader>
-      <CardContent>
+      <CardContent className="overflow-x-auto">
         {deltas.length === 0 ? (
           <p className="text-muted-foreground text-center py-8">
             No changes this week
           </p>
         ) : (
-          <Table>
+          <Table className="min-w-[600px]">
             <TableHeader>
               <TableRow>
                 <TableHead>Project</TableHead>

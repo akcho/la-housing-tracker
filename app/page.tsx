@@ -21,18 +21,18 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b">
-        <div className="container mx-auto px-4 py-6">
-          <h1 className="text-3xl font-bold tracking-tight">
+        <div className="container mx-auto px-4 sm:px-6 py-4 sm:py-6">
+          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">
             LA Housing Tracker
           </h1>
-          <p className="text-muted-foreground mt-1">
+          <p className="text-muted-foreground mt-1 text-sm sm:text-base">
             Tracking Los Angeles housing production against RHNA goals
           </p>
         </div>
       </header>
 
-      <main className="container mx-auto px-4 py-8 space-y-8">
-        <div className="grid gap-8 md:grid-cols-2">
+      <main className="container mx-auto px-4 sm:px-6 py-6 sm:py-8 space-y-6 sm:space-y-8">
+        <div className="grid gap-6 sm:gap-8 md:grid-cols-2">
           <RHNATargetsTable targets={targets} />
           <ProgressChart data={progressData} />
         </div>
@@ -41,8 +41,8 @@ export default function Home() {
 
         <WeeklyDeltas deltas={weeklyDeltas} />
 
-        <section className="border-t pt-8">
-          <h2 className="text-xl font-semibold mb-4">About This Data</h2>
+        <section className="border-t pt-6 sm:pt-8">
+          <h2 className="text-lg sm:text-xl font-semibold mb-3 sm:mb-4">About This Data</h2>
           <p className="text-muted-foreground max-w-3xl">
             This tracker monitors housing development in Los Angeles against the
             Regional Housing Needs Assessment (RHNA) targets for the 6th cycle
@@ -57,8 +57,8 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t mt-12">
-        <div className="container mx-auto px-4 py-6 text-center text-muted-foreground text-sm">
+      <footer className="border-t">
+        <div className="container mx-auto px-4 sm:px-6 py-4 sm:py-6 text-center text-muted-foreground text-sm">
           <p>
             Data last updated:{" "}
             {new Date(current.generatedAt).toLocaleDateString()}

@@ -41,17 +41,17 @@ export function CumulativeProgress({ data }: CumulativeProgressProps) {
           Housing units by income category and status
         </CardDescription>
       </CardHeader>
-      <CardContent>
-        <Table className="table-fixed w-full">
+      <CardContent className="overflow-x-auto">
+        <Table className="table-fixed w-full min-w-[700px]">
           <TableHeader>
             <TableRow>
               <TableHead className="w-[22%]">Income Category</TableHead>
               <TableHead className="text-right w-[13%]">Required</TableHead>
               <TableHead className="text-right w-[13%]">Filed</TableHead>
               <TableHead className="text-right w-[13%]">Approved</TableHead>
-              <TableHead className="text-right w-[13%]">Under Construction</TableHead>
-              <TableHead className="text-right w-[13%]">Completed</TableHead>
-              <TableHead className="text-right w-[13%]">% of RHNA</TableHead>
+              <TableHead className="text-right w-[13%]">Building</TableHead>
+              <TableHead className="text-right w-[13%]">Done</TableHead>
+              <TableHead className="text-right w-[13%]">% RHNA</TableHead>
             </TableRow>
           </TableHeader>
           <TableBody>
